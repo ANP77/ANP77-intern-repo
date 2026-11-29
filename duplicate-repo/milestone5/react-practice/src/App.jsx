@@ -6,6 +6,7 @@ import Home from './Home';
 import Profile from './Profile';
 import EffectDemo from './EffectDemo';
 import MemoDemo from './MemoDemo';
+import CallbackDemo from './CallbackDemo';
 
 function App() {
   return (
@@ -18,7 +19,7 @@ function App() {
           </nav>
         </div>
         <Routes>
-          <Route path="/" element={<><Home /><EffectDemo /><MemoDemo /></>} />
+          <Route path="/" element={<><Home /><EffectDemo /><MemoDemo /><CallbackDemo /></>} />
           <Route path="/profile" element={<Profile />} />
         </Routes>
         <div className="flex flex-col items-center gap-4 mt-30">
