@@ -12,7 +12,7 @@ const counterSlice = createSlice({
         },
         decrement: (state) => {
             state.value--;
-        },
+        }, 
         reset: (state) => {
             state.value = 0;
         },
@@ -20,4 +20,7 @@ const counterSlice = createSlice({
 });
 
 export const { increment, decrement, reset } = counterSlice.actions;
+
+export const selectCount = (state) => state.counter.value;
+
 export default counterSlice.reducer;

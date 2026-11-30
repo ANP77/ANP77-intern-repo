@@ -8,6 +8,7 @@ import EffectDemo from './EffectDemo';
 import MemoDemo from './MemoDemo';
 import CallbackDemo from './CallbackDemo';
 import ApiDemo from './ApiDemo';
+import CounterMessage from './CounterMessage';
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
           <HelloWorld name="Focus Bear" />
           <div className="text-center [&_button]:bg-orange-500 [&_button]:text-white [&_button]:px-4 [&_button]:py-2 [&_button]:rounded-lg [&_button]:mt-4">
             <Counter />
+            <CounterMessage />
           </div>
         </div>
         <Form />
