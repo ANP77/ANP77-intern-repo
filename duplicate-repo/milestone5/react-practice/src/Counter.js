@@ -1,10 +1,10 @@
 import {createElement} from 'react';
 import {useSelector, useDispatch} from 'react-redux';
-import {increment} from './CounterSlice';
+import {increment, selectCount} from './CounterSlice';
 
 function Counter() {
-    // Connect redux to the Counter.js component
-    const count = useSelector((state) => state.counter.value);
+    // Access the counter value using the selector function
+    const count = useSelector(selectCount);
     const dispatch = useDispatch();
 
     return createElement(
