@@ -1,0 +1,10 @@
+# Understanding React Native Components vs. React Components Reflection
+
+## What are the key differences between `<View>` and `<div>`?
+`<View>` is a core React Native component used to group and organise other components, whereas `<div>` is an HTML element used to group content on web pages. On mobile devices, `<View>` renders as a native UI component, while `<div>` renders as an HTML element in the browser DOM. `<View>` uses Flexbox for layout and accepts JavaScript style objects through the style prop, whereas `<div>` can be styled using CSS classes or inline styles. Additionally, text within a `<View>` must be wrapped inside a `<Text>` component, whereas a `<div>` can contain text directly.
+
+## How does StyleSheet.create() improve performance compared to inline styles?
+When styles are defined using StyleSheet.create() outside a component, the style objects can be created once and reused across multiple renders. In contrast, inline style objects defined within a component are recreated each time the component renders. Reusing style objects can reduce unnecessary object creation and maintain stable style references. StyleSheet.create() also improves code readability, reusability and maintainability and provides static type checking for style properties. However, using StyleSheet.create() does not automatically guarantee significant performance improvements.
+
+## Why doesn’t React Native use className like React web?
+React Native does not use className by default because it renders native UI components rather than HTML elements in a browser DOM. Therefore, it does not rely on the browser's CSS styling system. Instead, React Native uses the style prop to apply styles through JavaScript objects. Many style properties are similar to CSS properties but use camelCase naming conventions, such as backgroundColor instead of background-color.
