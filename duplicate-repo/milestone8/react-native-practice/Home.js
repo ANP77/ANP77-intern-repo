@@ -1,12 +1,16 @@
-import { createElement } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, useWindowDimensions } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
+import { Button } from 'react-native-paper';
 
 function Home() {
+    const {width} = useWindowDimensions();
+    const isLargeScreen = width >= 600;
+
     return (
         <View style={styles.container}>
-            <Text style={styles.heading}>Home Page</Text>
-            <Text style={{fontSize: 24, margin: 10}}>Welcome to Focus Bear!</Text>
+            <Text style={[styles.heading, {fontSize: isLargeScreen? 56 : 36}]}>Home Page</Text>
+            <Text style={{fontSize: isLargeScreen? 48 : 24, margin: 10}}>Welcome to Focus Bear!</Text>
+            <Button buttonColor='#ea580c' textColor='white' mode="contained" onPress={() => console.log("Button Pressed")}>Start</Button>
             <StatusBar style="auto" />
         </View>
     )
@@ -19,7 +23,6 @@ const styles = StyleSheet.create({
         alignItems: 'center'
     },
     heading: {
-        fontSize: 36,
         color: '#ea580c'
     }
 });
