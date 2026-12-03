@@ -1,4 +1,4 @@
-# Learning Goals
+# Learning Goals Reflection
 
 ## What do you hope to learn from this internship?
 I hope to gain practical experience in software development and understand how development teams operate in a professional environment. I also want to learn how the technical knowledge I have gained at university can be applied to real-world projects.
