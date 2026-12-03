@@ -1,4 +1,4 @@
-# Introduction to Unit Testing with Jest
+# Introduction to Unit Testing with Jest Reflection 
 
 ## Why is automated testing important in software development?
 Automated testing is important because it helps developers identify bugs early, verify that code behaves as expected and prevent regressions when changes are made to an application. It also reduces the time and effort required for repetitive manual testing, improves code reliability and allows developers to make changes with greater confidence.
