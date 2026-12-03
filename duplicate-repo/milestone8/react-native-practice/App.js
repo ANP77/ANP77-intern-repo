@@ -4,6 +4,7 @@ import { PaperProvider } from 'react-native-paper';
 import * as Linking from 'expo-linking';
 import Home from './Home';
 import Profile from './Profile';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 const Stack = createNativeStackNavigator();
 
@@ -19,7 +20,8 @@ const linking = {
 
 export default function App() {
   return (
-    <PaperProvider>
+    <GestureHandlerRootView style={{flex: 1}}>
+      <PaperProvider>
       <NavigationContainer linking={linking} onStateChange={(state) => console.log(state)}>
         <Stack.Navigator initialRouteName="Home">
           <Stack.Screen name="Home" component={Home} />
@@ -27,5 +29,6 @@ export default function App() {
         </Stack.Navigator>
       </NavigationContainer>
     </PaperProvider>
+    </GestureHandlerRootView>
   );
 }
