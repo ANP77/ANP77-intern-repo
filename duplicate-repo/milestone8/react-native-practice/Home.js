@@ -2,7 +2,7 @@ import { View, Text, StyleSheet, useWindowDimensions } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { Button } from 'react-native-paper';
 
-function Home() {
+function Home({navigation}) {
     const {width} = useWindowDimensions();
     const isLargeScreen = width >= 600;
 
@@ -10,7 +10,7 @@ function Home() {
         <View style={styles.container}>
             <Text style={[styles.heading, {fontSize: isLargeScreen? 56 : 36}]}>Home Page</Text>
             <Text style={{fontSize: isLargeScreen? 48 : 24, margin: 10}}>Welcome to Focus Bear!</Text>
-            <Button buttonColor='#ea580c' textColor='white' mode="contained" onPress={() => console.log("Button Pressed")}>Start</Button>
+            <Button buttonColor='#ea580c' textColor='white' mode="contained" onPress={() => navigation.navigate('Profile')}>Start</Button>
             <StatusBar style="auto" />
         </View>
     )
