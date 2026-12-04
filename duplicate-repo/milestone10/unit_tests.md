@@ -5,3 +5,11 @@ Automated testing is important because it helps developers identify bugs early, 
 
 ## What did you find challenging when writing your first Jest test?
 The most challenging part was setting up Jest rather than writing the test itself. I initially had to understand why Babel was needed to support the ES Module syntax used in my existing React project. I also encountered an issue with the Babel configuration file because it used CommonJS syntax while my project was configured to use ES Modules. I learned that changing the configuration file extension from .js to .cjs allows Node.js to recognise it as a CommonJS file. This helped me better understand the differences between module systems and how Jest can be configured to work with an existing React project.
+
+# Testing Redux with Jest
+ 
+## What was the most challenging part of testing Redux?
+The most challenging part was understanding how to structure the tests by providing an initial state, passing an appropriate action to the reducer and verifying the expected updated state. It was also important to ensure that each test was independent and covered the expected behaviour of the reducer.
+
+## How do Redux tests differ from React component tests? 
+Redux reducer tests focus on state management logic, such as verifying whether reducers update the state correctly in response to actions. These tests can be performed without rendering user interface components. React component tests, on the other hand, focus on component rendering, behaviour and user interactions. While Redux reducer tests validate the underlying state management logic, React component tests validate the behaviour of the user interface.
