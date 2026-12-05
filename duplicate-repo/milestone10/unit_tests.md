@@ -13,3 +13,11 @@ The most challenging part was understanding how to structure the tests by provid
 
 ## How do Redux tests differ from React component tests? 
 Redux reducer tests focus on state management logic, such as verifying whether reducers update the state correctly in response to actions. These tests can be performed without rendering user interface components. React component tests, on the other hand, focus on component rendering, behaviour and user interactions. While Redux reducer tests validate the underlying state management logic, React component tests validate the behaviour of the user interface.
+
+# Testing React Components with Jest & React Testing Library
+
+## What are the benefits of using React Testing Library instead of testing implementation details?
+React Testing Library focuses on testing components from a user's perspective by verifying rendered content, component behaviour and user interactions rather than internal implementation details. This makes tests more maintainable and less dependent on how a component is implemented. Changes to the internal implementation do not necessarily require changes to the tests as long as the expected behaviour remains the same.
+
+## What challenges did you encounter when simulating user interaction?
+The most challenging part was setting up the testing environment and understanding the additional dependencies required for React component testing. I encountered errors due to missing dependencies and learned how jsdom provides a simulated browser environment for testing React components. 
