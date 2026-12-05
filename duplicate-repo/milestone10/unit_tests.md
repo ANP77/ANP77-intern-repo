@@ -21,3 +21,14 @@ React Testing Library focuses on testing components from a user's perspective by
 
 ## What challenges did you encounter when simulating user interaction?
 The most challenging part was setting up the testing environment and understanding the additional dependencies required for React component testing. I encountered errors due to missing dependencies and learned how jsdom provides a simulated browser environment for testing React components. 
+
+# Mocking API Calls in Jest
+
+## Why is it important to mock API calls in tests?
+Mocking API calls allows developers to test component behaviour without relying on actual network requests or external services. This makes tests faster, more reliable and consistent by allowing developers to control API responses. It also enables developers to test different scenarios, such as successful responses and network errors.
+
+## What are some common pitfalls when testing asynchronous code?
+- Failing to wait for asynchronous operations to complete
+- Performing assertions before component state has been updated
+- Not handling rejected promises 
+- Failing to reset mocks between tests
