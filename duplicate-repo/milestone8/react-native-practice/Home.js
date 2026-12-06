@@ -4,6 +4,7 @@ import { Button } from 'react-native-paper';
 import GestureDemo from './GestureDemo';
 import AnimationDemo from './AnimationDemo';
 import PerformanceDemo from './PerformanceDemo';
+import ApiDemo from './ApiDemo';
 
 function Home({navigation}) {
     const {width} = useWindowDimensions();
@@ -14,7 +15,10 @@ function Home({navigation}) {
             <Text style={[styles.heading, {fontSize: isLargeScreen? 56 : 36}]}>Home Page</Text>
             <Text style={{fontSize: isLargeScreen? 48 : 24, margin: 10}}>Welcome to Focus Bear!</Text>
             <Button buttonColor='#ea580c' textColor='white' mode="contained" onPress={() => navigation.navigate('Profile')}>Start</Button>
-            <GestureDemo /><AnimationDemo /><PerformanceDemo />
+            <GestureDemo />
+            {/* <AnimationDemo /> */}
+            {/* <PerformanceDemo /> */}
+            <ApiDemo />
             <StatusBar style="auto" />
         </View>
     )
