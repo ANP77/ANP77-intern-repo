@@ -13,9 +13,16 @@ function ApiDemo() {
             setLoading(true);
             setError('');
 
+            console.log('Sending API request...');
+
             const response = await api.get('/posts/1');
+
+            console.log('Response status:', response.status);
+            console.log('Response data:', response.data);
+
             setData(response.data);
         } catch (err) {
+            console.error('API request failed:', err.message);
             setError('Failed to fetch data. Please try again.');
         } finally {
             setLoading(false);
