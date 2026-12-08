@@ -10,7 +10,7 @@ I can adjust my communication style by using clear and direct language, providin
 - Inconsistent layouts or unexpected changes to the interface.
 - Negative or judgemental language when users fail to complete tasks.
 - Rigid routines and limited customisation options.
-- Making assumptions about users abilities, preferences and support needs.
+- Making assumptions about users' abilities, preferences and support needs.
 
 ## What is one practical change you can make in your work to better support vulnerable populations?
 As a Mobile App Developer Intern, I can consider accessibility and cognitive load when implementing and testing application features. I will pay particular attention to whether interfaces are clear, consistent and easy to navigate, and whether instructions and feedback are supportive rather than overwhelming or judgemental.
