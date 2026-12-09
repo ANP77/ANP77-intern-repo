@@ -6,6 +6,7 @@ import GestureDemo from './GestureDemo';
 // import PerformanceDemo from './PerformanceDemo';
 import ApiDemo from './ApiDemo';
 import LoggingDemo from './LoggingDemo';
+import LanguageDemo from './LanguageDemo';
 
 function Home({navigation}) {
     const {width} = useWindowDimensions();
@@ -20,7 +21,8 @@ function Home({navigation}) {
             {/* <AnimationDemo /> */}
             {/* <PerformanceDemo /> */}
             <ApiDemo />
-            <LoggingDemo />
+            {/* <LoggingDemo /> */}
+            <LanguageDemo />
             <StatusBar style="auto" />
         </View>
     )

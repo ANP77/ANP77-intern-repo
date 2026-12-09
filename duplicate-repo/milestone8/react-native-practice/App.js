@@ -6,6 +6,7 @@ import Home from './Home';
 import Profile from './Profile';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import * as Sentry from '@sentry/react-native';
+import './i18n';
 
 Sentry.init({
   dsn: 'https://4f4324bb3e5a95a287f12eb64ac838d0@o4512572211789824.ingest.de.sentry.io/4512572215066704',
