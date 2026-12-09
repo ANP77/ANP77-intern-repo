@@ -6,7 +6,7 @@ function Counter() {
     return createElement(
         'div',
         null,
-        createElement('h1', null, `Count: ${count}`),
+        createElement('h1', null, `Count : ${count}`),
         createElement(
             'button',
             {onClick: () => setCount(count + 1)},
@@ -15,4 +15,4 @@ function Counter() {
     )
 }   
 
-export default Counter;
+export default Counter; 
