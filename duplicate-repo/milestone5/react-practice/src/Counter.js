@@ -10,7 +10,7 @@ function Counter() {
     return createElement(
         'div',
         null,
-        createElement('h1', null, `Count: ${count}`),
+        createElement('h1', null, `Count : ${count}`),
         createElement(
             'button',
             {onClick: () => dispatch(increment())},
