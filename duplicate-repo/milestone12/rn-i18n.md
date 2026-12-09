@@ -1,0 +1,10 @@
+# Implementing Localisation (i18n) with react-i18next
+
+## How does react-i18next handle translations?
+React-i18next integrates the i18next internationalisation library with React components. Translations are defined using key-value pairs for each supported language. Components can access translated content through the useTranslation hook and the t() function. The changeLanguage() method allows users to dynamically switch between supported languages, automatically updating translated content within components. A fallback language can also be configured to handle missing translations.
+
+## What challenges arise when localising a React Native app?
+Challenges include maintaining accurate and consistent translations, handling differences in text length, supporting different writing systems and right-to-left languages, and adapting regional formats such as dates, numbers and currencies. Translated text may also affect application layouts, requiring adjustments to maintain readability and usability. Additionally, developers need to manage missing translations, store user language preferences and ensure that language changes are applied consistently throughout the application.
+
+## How would you test localisation support in an app?
+I would test localisation support by switching between supported languages and verifying that translated content is displayed correctly throughout the application. I would also check that the interface accommodates different text lengths and writing systems without affecting readability or layout. Additionally, I would test fallback behaviour for missing translations, regional formatting and whether the selected language preference is retained after restarting the application. Testing across different devices, screen sizes and platforms would help ensure a consistent user experience.
