@@ -38,6 +38,8 @@ Sentry.init({
 
 const Stack = createNativeStackNavigator();
 
+console.log('Profile deep link:', Linking.createURL('profile'));
+
 const linking = {
   prefixes: [Linking.createURL('/')],
   config : {
