@@ -2,9 +2,10 @@ import { View, Text, StyleSheet, useWindowDimensions } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { Button } from 'react-native-paper';
 import GestureDemo from './GestureDemo';
-import AnimationDemo from './AnimationDemo';
-import PerformanceDemo from './PerformanceDemo';
+// import AnimationDemo from './AnimationDemo';
+// import PerformanceDemo from './PerformanceDemo';
 import ApiDemo from './ApiDemo';
+import LoggingDemo from './LoggingDemo';
 
 function Home({navigation}) {
     const {width} = useWindowDimensions();
@@ -19,6 +20,7 @@ function Home({navigation}) {
             {/* <AnimationDemo /> */}
             {/* <PerformanceDemo /> */}
             <ApiDemo />
+            <LoggingDemo />
             <StatusBar style="auto" />
         </View>
     )
