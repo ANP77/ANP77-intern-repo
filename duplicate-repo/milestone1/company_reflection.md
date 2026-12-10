@@ -1,0 +1,16 @@
+# Understanding of Focus Bear's mission and vision
+
+## Why do you think Focus Bear was created?
+I think Focus Bear was created to address the limitations of existing productivity applications, particularly for neurodivergent individuals. The founder and members of the team experienced productivity and wellbeing challenges themselves and recognised that existing solutions did not adequately accommodate their needs. Focus Bear was therefore developed to provide a more supportive and personalised approach to productivity that considers both daily responsibilities and personal wellbeing.
+
+## What problem is Focus Bear solving?
+Focus Bear addresses challenges such as digital distractions, procrastination, difficulty maintaining consistent routines, time management and burnout. It provides features such as distraction blocking, guided morning and evening routines, focus sessions, habit tracking and regular break reminders. By combining these features, Focus Bear helps users manage their daily responsibilities while developing healthier and more sustainable habits.
+
+## Why do you think this mission is important?
+When applications like Focus Bear help individuals channel their creativity rather than fight against their natural ways of thinking, they create opportunities for those individuals to recognise unexpected patterns, make unique connections and approach problems from different perspectives. I think this mission is important because productivity should not be about forcing everyone to think and work in the same way, but about helping individuals recognise their strengths and reach their potential.
+
+## How does Focus Bear’s work align with your personal values or interests?
+I value individuality and believe that technology should accommodate different ways of thinking and working. I personally enjoy planning my day and seeing it filled with meaningful tasks and activities. Having a structured plan helps me stay productive and manage my responsibilities more effectively. An application like Focus Bear that provides structure while accommodating individual needs aligns with my interest in developing technology that is both practical and inclusive. At one point, I even started planning to develop my own planner that would suit my personal needs and preferences. However, due to university and other responsibilities, I was unable to pursue the idea further. Through my internship at Focus Bear, I would love to contribute to improving the planning aspect of the application and help create a more intuitive, flexible and personalised planning experience for users.
+
+## Do you personally relate to any of the challenges that Focus Bear aims to solve?
+Yes, I have struggled with social interactions and maintaining eye contact, and the overthinking associated with these experiences sometimes affects my ability to concentrate. This is something I still struggle with. However, I find that having a clear plan and a to-do list for the day helps me redirect my attention towards my tasks and manage my time more effectively. I can therefore personally relate to the importance of having tools that provide structure, minimise distractions and support consistent routines.
